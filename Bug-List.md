@@ -56,15 +56,15 @@
 
 ## MySQL
 
-|No.|Version|Bug or CVE| Commit|
-|:---:|:---:|:---:|:---:|
-|1|v8.0|Bug|ID98190|
-|2|8.0|Bug|ID98119|
-|3|v8.0|Bug|ID99438|
-|4|v8.0|Bug|ID99424|
-|5|v8.0|Bug|ID99420|
-|6|v8.0|Bug|ID99421|
-|7|v8.0|Bug|ID99454|
+|No.|Version|Description| ID | Severity | Status |
+|:---:|:---:|:---:|:---:|:--:|:-:|
+|1|v8.0|Bug|ID98119|  Serious | Fixed |
+|2|v8.0|Bug|ID98190| Critical | Verified |
+|3|v8.0|Bug|ID99420| ? | ? |
+|4|v8.0| Assertion failure: dict0dict.cc |[ID99421](https://bugs.mysql.com/bug.php?id=99421)| Critical | Verified |
+|5|v8.0|Bug|ID99424| ? | ? |
+|6|v8.0|Bug|ID99438| ? | ? |
+|7|v8.0|Bug|ID99454| ? | ? |
 
 ## MariaDB
 
